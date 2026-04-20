@@ -24,7 +24,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=MohamedSheref10&show_icons=true&theme=dark&hide_border=false&icon_color=FF8C00&cache_bust=Ahmed_log_2026" height="180px" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedSheref10&langs_count=10&layout=compact&theme=dark&hide_border=false&cache_bust=Ahmed_log_2026" height="180px" alt="Top Languages" />
 </div>
-
+<img src="https://streak-stats.demolab.com?user=MohamedSheref10&theme=dark&hide_border=false&cache_bust=Ahmed_log_2026" width="100%" alt="GitHub Streak" />
 ---
 
 ## 🛠 Tech Stack
